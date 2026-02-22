@@ -57,10 +57,16 @@ tests/
 └── test_service.py
 ```
 
+## Standalone Repo
+
+Install via pip: `pip install git+https://github.com/brandoncrabpi/yr-weather.git`
+- `yr-weather -33.9288 18.4174`
+- Tagged: v1.0.0
+
 ## Usage Terms
 
 - User-Agent required (included).
 - Cache 10min+ per location.
-- Credit: &quot;Data from MET Norway&quot;.
+- Credit: "Data from MET Norway".
 
 Refactored for production: no defaults, tests, modular service.

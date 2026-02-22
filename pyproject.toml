@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "yr-weather"
 dynamic = ["version"]
-description = "Yr.no (MET Norway) weather CLI - current + forecasts. Modular, tested, no defaults."
+description = "Yr.no (MET Norway) weather CLI v1.0.0 - modular, tested, production-ready."
 readme = "README.md"
 authors = [{name = "Crabpi", email = "crabpi@openclaw.ai"}]
 license = {file = "LICENSE"}
@@ -26,8 +26,9 @@ yr-weather = "scripts.weather:main"
 yr-tomorrow = "scripts.tomorrow:main"
 
 [project.urls]
-Homepage = "https://github.com/openclaw/openclaw/tree/main/skills/yr-weather"
-Repository = "https://github.com/openclaw/openclaw"
+Homepage = "https://github.com/brandoncrabpi/yr-weather"
+Repository = "https://github.com/brandoncrabpi/yr-weather"
+Changelog = "https://github.com/brandoncrabpi/yr-weather/releases"
 
 [tool.hatch.version]
 path = "scripts/__init__.py"
